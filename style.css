@@ -5,33 +5,129 @@
 @media(max-width:600px){.shell{width:min(var(--max),calc(100% - 34px))}.nav{height:68px}.brand{font-size:18px}.brand img{width:30px;height:30px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;padding:18px 22px 22px;background:#0b0b0b;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}.nav-links.open{display:flex}.nav-cta{display:none}.hero{padding:72px 0 55px;min-height:auto}.hero h1{font-size:58px;letter-spacing:-4px}.hero-copy{font-size:15px}.page-hero{padding:70px 0 42px}.page-hero h1{letter-spacing:-3px}.section{padding:54px 0}.section-head h2{font-size:27px}.project-grid,.services-grid{grid-template-columns:1fr}.banner-strip{align-items:flex-start;flex-direction:column}.video-caption{flex-direction:column;gap:4px}.music-player{left:9px;bottom:9px;gap:7px;padding:8px}.music-meta{min-width:75px;max-width:105px}.music-volume,.music-state{display:none}.music-cover{width:34px;height:34px}.footer-inner{align-items:flex-start;flex-direction:column}.site-footer{padding-bottom:100px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 
-/* Minecraft theme — opt-in, site-wide */
-@font-face{font-family:'Minecraft';src:url('minecraft.ttf') format('truetype');font-display:swap}
-body.minecraft-theme{--bg:#171b13;--surface:#242c1d;--surface-2:#303a26;--text:#f1f0d7;--muted:#b2b89b;--line:rgba(205,220,160,.28);font-family:'Minecraft',monospace;background-color:#171b13;background-image:linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px);background-size:16px 16px}
-body.minecraft-theme *{font-family:'Minecraft',monospace!important;letter-spacing:0!important}
-body.minecraft-theme .site-header{background:rgba(20,27,16,.96);backdrop-filter:none;border-bottom:3px solid #596b3e}
-body.minecraft-theme .brand,body.minecraft-theme .nav-links a,body.minecraft-theme .nav-cta,body.minecraft-theme .button,body.minecraft-theme .eyebrow,body.minecraft-theme .card-index,body.minecraft-theme .text-link,body.minecraft-theme .timeline-date,body.minecraft-theme .tag{font-size:10px}
-body.minecraft-theme .hero h1,body.minecraft-theme .page-hero h1{font-size:clamp(34px,6vw,68px);line-height:1.25;letter-spacing:0}
-body.minecraft-theme .hero-copy,body.minecraft-theme .page-hero p,body.minecraft-theme .feature-card p,body.minecraft-theme .project-card p,body.minecraft-theme .service-card p,body.minecraft-theme .prose,body.minecraft-theme .timeline-item p{font-size:11px;line-height:2}
-body.minecraft-theme .feature-card,body.minecraft-theme .project-card,body.minecraft-theme .service-card,body.minecraft-theme .quote-card,body.minecraft-theme .info-card,body.minecraft-theme .about-photo,body.minecraft-theme .timeline-item,body.minecraft-theme .banner-strip,body.minecraft-theme .skill,body.minecraft-theme .button,body.minecraft-theme .nav-cta{border-radius:0;border:2px solid #66794a;box-shadow:4px 4px 0 #090d08}
-body.minecraft-theme .feature-card,body.minecraft-theme .project-card,body.minecraft-theme .service-card,body.minecraft-theme .timeline-item,body.minecraft-theme .about-photo{background:#242c1d}
-body.minecraft-theme .button.primary{background:#718c4b;color:#10160c;border-color:#a1bd70}
-body.minecraft-theme .profile-frame{border-radius:0;border:4px solid #778d51;background:#303a26;box-shadow:6px 6px 0 #090d08;transform:none}
-body.minecraft-theme .profile-frame img,body.minecraft-theme .about-photo img,body.minecraft-theme .music-cover,body.minecraft-theme .brand img{border-radius:0;image-rendering:pixelated}
-body.minecraft-theme .profile-note{border-radius:0;background:#718c4b;color:#10160c;box-shadow:4px 4px 0 #090d08}
-body.minecraft-theme .music-player{border:2px solid #66794a;border-radius:0;background:#20291a;backdrop-filter:none;box-shadow:4px 4px 0 #090d08}
-body.minecraft-theme .music-controls button{font-size:10px}
-body.minecraft-theme .music-volume{accent-color:#a1bd70}
-body.minecraft-theme .site-footer{border-top:2px solid #596b3e}
-body.minecraft-theme .custom-cursor{image-rendering:pixelated}
-.theme-toggle{position:fixed;right:18px;bottom:18px;z-index:80;padding:12px 14px;border:1px solid #ffffff2b;border-radius:9px;background:#151515;color:#eee;font:10px 'Minecraft',monospace;cursor:pointer;box-shadow:0 8px 28px #0008;transition:transform .2s,border-color .2s}
-.theme-toggle:hover{transform:translateY(-2px);border-color:#888}
-body.minecraft-theme .theme-toggle{background:#718c4b;color:#10160c;border:2px solid #a1bd70;border-radius:0;box-shadow:4px 4px 0 #090d08;font-family:'Minecraft',monospace}
-@media(max-width:600px){.theme-toggle{right:9px;bottom:9px;padding:10px;font-size:9px}body.minecraft-theme .theme-toggle{right:9px;bottom:9px}}
+/* GTA VI / Vice City theme — opt-in, site-wide */
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Bebas+Neue&display=swap');
+body.gta-theme{
+  --bg:#170d20;--surface:#27142f;--surface-2:#3a1c3b;--text:#fff1e9;--muted:#e1b2ad;--line:rgba(255,174,159,.25);
+  background-color:#170d20;
+  background-image:
+    radial-gradient(ellipse at 12% 5%,rgba(255,106,133,.36),transparent 35rem),
+    radial-gradient(ellipse at 88% 18%,rgba(255,174,91,.28),transparent 32rem),
+    radial-gradient(ellipse at 65% 80%,rgba(41,183,184,.16),transparent 34rem),
+    linear-gradient(145deg,#170d20 0%,#32172f 48%,#171126 100%);
+  color:var(--text);
+}
+body.gta-theme *{font-family:'Barlow Condensed','DM Sans',sans-serif}
+body.gta-theme .site-header{
+  background:rgba(27,12,31,.78);border-bottom:1px solid rgba(255,174,159,.28);
+  -webkit-backdrop-filter:blur(22px) saturate(150%);backdrop-filter:blur(22px) saturate(150%);
+}
+body.gta-theme .brand{font-family:'Bebas Neue',sans-serif;font-size:27px;letter-spacing:1.3px}
+body.gta-theme .nav-links a,body.gta-theme .nav-cta,body.gta-theme .button,
+body.gta-theme .eyebrow,body.gta-theme .card-index,body.gta-theme .text-link,
+body.gta-theme .timeline-date,body.gta-theme .tag{letter-spacing:1px;text-transform:uppercase}
+body.gta-theme .nav-links a{color:#e4b9b4}
+body.gta-theme .nav-links a:hover,body.gta-theme .nav-links a[aria-current=page]{color:#fff;text-shadow:0 0 16px #ff8ca0}
+body.gta-theme .hero h1,body.gta-theme .page-hero h1{
+  font-family:'Bebas Neue',sans-serif;font-size:clamp(64px,9vw,112px);line-height:.9;
+  letter-spacing:1px;text-transform:uppercase;text-shadow:0 8px 35px rgba(0,0,0,.25);
+}
+body.gta-theme .hero h1 span{
+  color:#ffad9a;
+  background:linear-gradient(100deg,#ffcf9b 0%,#ff8fa4 48%,#8ee3dc 100%);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+}
+body.gta-theme .eyebrow{color:#ffc0ae}
+body.gta-theme .eyebrow::before{background:linear-gradient(90deg,#ff9a9e,#ffd18c)}
+body.gta-theme .hero-copy,body.gta-theme .page-hero p{color:#e2bfc0}
+body.gta-theme .button,body.gta-theme .nav-cta{
+  border:1px solid rgba(255,183,164,.34);border-radius:5px;
+  background:rgba(255,255,255,.055);color:#fff2eb;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.12);
+}
+body.gta-theme .button.primary{
+  color:#28132b;border:1px solid #ffc5a3;
+  background:linear-gradient(115deg,#ffd18f 0%,#ff9a9e 52%,#ff789e 100%);
+  box-shadow:0 8px 28px rgba(255,113,139,.2);
+}
+body.gta-theme .button:hover,body.gta-theme .nav-cta:hover{border-color:#ffb8a9;background:rgba(255,174,159,.13)}
+body.gta-theme .button.primary:hover{background:linear-gradient(115deg,#ffe0a6,#ffa4aa 52%,#ff8ba9)}
+body.gta-theme .profile-frame{
+  border:1px solid rgba(255,196,169,.5);border-radius:9px;padding:9px;
+  background:linear-gradient(145deg,rgba(255,203,161,.38),rgba(255,111,147,.12) 52%,rgba(43,190,190,.18));
+  box-shadow:0 25px 75px rgba(0,0,0,.38),0 0 45px rgba(255,118,146,.13);transform:rotate(2deg);
+}
+body.gta-theme .profile-frame img{border-radius:4px}
+body.gta-theme .profile-note{
+  border:1px solid rgba(255,220,194,.6);border-radius:4px;
+  background:linear-gradient(100deg,#ffd18f,#ff8fa4);color:#30152e;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);text-transform:uppercase;letter-spacing:1.5px;
+}
+body.gta-theme .feature-card,body.gta-theme .project-card,body.gta-theme .service-card,
+body.gta-theme .quote-card,body.gta-theme .info-card,body.gta-theme .timeline-item,
+body.gta-theme .about-photo,body.gta-theme .testimonial-note{
+  border:1px solid rgba(255,177,162,.2);border-radius:7px;
+  background:linear-gradient(145deg,rgba(75,34,65,.72),rgba(30,18,39,.78));
+  box-shadow:inset 0 1px 0 rgba(255,218,196,.08),0 18px 48px rgba(0,0,0,.18);
+}
+body.gta-theme .feature-card:hover,body.gta-theme .project-card:hover,body.gta-theme .service-card:hover{
+  border-color:rgba(255,171,159,.55);box-shadow:0 20px 55px rgba(255,105,141,.12);
+}
+body.gta-theme .feature-card h3,body.gta-theme .project-card h3,body.gta-theme .service-card h3,
+body.gta-theme .section-head h2,body.gta-theme .timeline-item h3{
+  font-family:'Bebas Neue',sans-serif;letter-spacing:.8px;text-transform:uppercase;
+}
+body.gta-theme .feature-card p,body.gta-theme .project-card p,body.gta-theme .service-card p,
+body.gta-theme .prose,body.gta-theme .timeline-item p{color:#dfb8ba}
+body.gta-theme .text-link{color:#ffb9a5}
+body.gta-theme .skill,body.gta-theme .tag{
+  border:1px solid rgba(255,180,162,.25);border-radius:4px;
+  background:rgba(255,255,255,.045);color:#f4d1c9;
+}
+body.gta-theme .banner-strip{
+  border:1px solid rgba(255,184,161,.35);border-radius:7px;
+  background:linear-gradient(110deg,rgba(255,126,145,.18),rgba(255,180,125,.09) 55%,rgba(43,185,183,.12));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.09),0 18px 48px rgba(0,0,0,.2);
+}
+body.gta-theme .banner-strip h3{font-family:'Bebas Neue',sans-serif;letter-spacing:1px;text-transform:uppercase}
+body.gta-theme .banner-strip p{color:#e2bfc0}
+body.gta-theme .testimonial-video{border-color:rgba(255,177,162,.35);border-radius:8px}
+body.gta-theme .music-player{
+  border:1px solid rgba(255,177,162,.38);border-radius:8px;
+  background:rgba(35,16,40,.86);box-shadow:0 15px 45px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.1);
+  -webkit-backdrop-filter:blur(24px) saturate(150%);backdrop-filter:blur(24px) saturate(150%);
+}
+body.gta-theme .music-cover{border-radius:4px}
+body.gta-theme .music-controls button{color:#ffe6dc}
+body.gta-theme .music-controls button:hover{background:rgba(255,157,160,.18);color:#fff}
+body.gta-theme .music-volume{accent-color:#ff9da3}
+body.gta-theme .music-state{color:#ffc0ae}
+body.gta-theme .site-footer{border-top-color:rgba(255,177,162,.22);color:#c99ea5}
+body.gta-theme .footer-links a:hover{color:#ffd2ad}
+body.gta-theme .socials a{border-color:rgba(255,177,162,.25);background:rgba(255,255,255,.05)}
+body.gta-theme .theme-toggle{
+  border:1px solid rgba(255,193,166,.55);border-radius:5px;
+  background:linear-gradient(110deg,#ffd18f,#ff9a9e 58%,#f47b9d);
+  color:#2c142e;font:700 11px 'Barlow Condensed',sans-serif;letter-spacing:1.2px;
+  text-transform:uppercase;box-shadow:0 10px 32px rgba(0,0,0,.35),0 0 25px rgba(255,119,148,.16);
+}
+body.gta-theme .theme-toggle:hover{transform:translateY(-2px);filter:brightness(1.08)}
+body.gta-theme .support-prompt,body.gta-theme .support-panel,body.gta-theme .support-option{
+  border-color:rgba(255,177,162,.32);background:rgba(38,17,43,.91);color:#fff0e8;
+}
+body.gta-theme .support-status-dot{background:#82ddd0;box-shadow:0 0 12px #82ddd088}
+body.gta-theme .support-panel-head strong{font-family:'Bebas Neue',sans-serif;letter-spacing:1px;text-transform:uppercase}
+body.gta-theme .support-kicker{color:#ffb6a7}
+body.gta-theme .support-option:hover{border-color:rgba(255,177,162,.6);background:rgba(255,151,157,.12)}
+body.gta-theme .support-option-icon{border-color:rgba(255,177,162,.25);background:rgba(255,255,255,.06)}
+body.gta-theme .support-panel>p,body.gta-theme .support-option small,body.gta-theme .support-foot{color:#d4aeb1}
+@media(max-width:600px){
+  body.gta-theme .hero h1{font-size:62px;letter-spacing:.5px}
+  body.gta-theme .nav-links{background:rgba(27,12,31,.96);border-bottom-color:rgba(255,174,159,.25)}
+}
 
-
-/* Subtle Apple-inspired glass refresh — keeps the existing layout and Minecraft theme */
-body:not(.minecraft-theme) {
+/* Subtle Apple-inspired glass refresh — remains the default theme when GTA VI mode is off */
+body:not(.gta-theme) {
   background:
     radial-gradient(ellipse at 14% 0%, rgba(115, 130, 160, .13), transparent 34rem),
     radial-gradient(ellipse at 88% 28%, rgba(255, 255, 255, .045), transparent 30rem),
@@ -40,25 +136,25 @@ body:not(.minecraft-theme) {
   --surface: rgba(255,255,255,.045);
   --surface-2: rgba(255,255,255,.075);
 }
-body:not(.minecraft-theme) .site-header {
+body:not(.gta-theme) .site-header {
   background: rgba(12,13,17,.66);
   -webkit-backdrop-filter: saturate(165%) blur(24px);
   backdrop-filter: saturate(165%) blur(24px);
   border-bottom: 1px solid rgba(255,255,255,.09);
 }
-body:not(.minecraft-theme) .brand img {
+body:not(.gta-theme) .brand img {
   border: 1px solid rgba(255,255,255,.22);
   box-shadow: 0 3px 18px rgba(0,0,0,.28);
 }
-body:not(.minecraft-theme) .nav-links a {
+body:not(.gta-theme) .nav-links a {
   transition: color .22s ease, opacity .22s ease;
 }
-body:not(.minecraft-theme) .nav-links a[aria-current=page] {
+body:not(.gta-theme) .nav-links a[aria-current=page] {
   color: #fff;
   text-shadow: 0 0 18px rgba(255,255,255,.22);
 }
-body:not(.minecraft-theme) .nav-cta,
-body:not(.minecraft-theme) .button {
+body:not(.gta-theme) .nav-cta,
+body:not(.gta-theme) .button {
   border-radius: 999px;
   border-color: rgba(255,255,255,.15);
   background: rgba(255,255,255,.045);
@@ -66,27 +162,27 @@ body:not(.minecraft-theme) .button {
   backdrop-filter: blur(14px);
   box-shadow: inset 0 1px 0 rgba(255,255,255,.07);
 }
-body:not(.minecraft-theme) .button.primary {
+body:not(.gta-theme) .button.primary {
   color: #101116;
   border-color: rgba(255,255,255,.82);
   background: linear-gradient(180deg,#fff,#dfe2e9);
   box-shadow: 0 5px 24px rgba(220,228,255,.12), inset 0 1px 0 #fff;
 }
-body:not(.minecraft-theme) .button:hover,
-body:not(.minecraft-theme) .nav-cta:hover {
+body:not(.gta-theme) .button:hover,
+body:not(.gta-theme) .nav-cta:hover {
   transform: translateY(-2px);
   border-color: rgba(255,255,255,.34);
   background-color: rgba(255,255,255,.09);
 }
-body:not(.minecraft-theme) .hero h1,
-body:not(.minecraft-theme) .page-hero h1 {
+body:not(.gta-theme) .hero h1,
+body:not(.gta-theme) .page-hero h1 {
   text-wrap: balance;
   text-shadow: 0 8px 48px rgba(255,255,255,.055);
 }
-body:not(.minecraft-theme) .hero h1 span {
+body:not(.gta-theme) .hero h1 span {
   color: #858b98;
 }
-body:not(.minecraft-theme) .profile-frame {
+body:not(.gta-theme) .profile-frame {
   border-radius: 34px;
   padding: 10px;
   border-color: rgba(255,255,255,.2);
@@ -95,23 +191,23 @@ body:not(.minecraft-theme) .profile-frame {
   -webkit-backdrop-filter: blur(18px);
   backdrop-filter: blur(18px);
 }
-body:not(.minecraft-theme) .profile-frame img {
+body:not(.gta-theme) .profile-frame img {
   border-radius: 25px;
 }
-body:not(.minecraft-theme) .profile-note {
+body:not(.gta-theme) .profile-note {
   border: 1px solid rgba(255,255,255,.7);
   border-radius: 999px;
   background: rgba(245,246,250,.9);
   box-shadow: 0 12px 36px rgba(0,0,0,.3), inset 0 1px 0 #fff;
 }
-body:not(.minecraft-theme) .feature-card,
-body:not(.minecraft-theme) .project-card,
-body:not(.minecraft-theme) .service-card,
-body:not(.minecraft-theme) .quote-card,
-body:not(.minecraft-theme) .info-card,
-body:not(.minecraft-theme) .timeline-item,
-body:not(.minecraft-theme) .about-photo,
-body:not(.minecraft-theme) .testimonial-note {
+body:not(.gta-theme) .feature-card,
+body:not(.gta-theme) .project-card,
+body:not(.gta-theme) .service-card,
+body:not(.gta-theme) .quote-card,
+body:not(.gta-theme) .info-card,
+body:not(.gta-theme) .timeline-item,
+body:not(.gta-theme) .about-photo,
+body:not(.gta-theme) .testimonial-note {
   border: 1px solid rgba(255,255,255,.105);
   border-radius: 20px;
   background: linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.025));
@@ -119,22 +215,22 @@ body:not(.minecraft-theme) .testimonial-note {
   -webkit-backdrop-filter: blur(18px);
   backdrop-filter: blur(18px);
 }
-body:not(.minecraft-theme) .feature-card:hover,
-body:not(.minecraft-theme) .project-card:hover,
-body:not(.minecraft-theme) .service-card:hover {
+body:not(.gta-theme) .feature-card:hover,
+body:not(.gta-theme) .project-card:hover,
+body:not(.gta-theme) .service-card:hover {
   transform: translateY(-5px);
   border-color: rgba(255,255,255,.22);
   background: linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.035));
   box-shadow: inset 0 1px 0 rgba(255,255,255,.1), 0 22px 55px rgba(0,0,0,.25);
 }
-body:not(.minecraft-theme) .skill,
-body:not(.minecraft-theme) .tag {
+body:not(.gta-theme) .skill,
+body:not(.gta-theme) .tag {
   border-radius: 999px;
   border-color: rgba(255,255,255,.13);
   background: rgba(255,255,255,.045);
   box-shadow: inset 0 1px 0 rgba(255,255,255,.05);
 }
-body:not(.minecraft-theme) .banner-strip {
+body:not(.gta-theme) .banner-strip {
   border: 1px solid rgba(255,255,255,.14);
   border-radius: 22px;
   background: linear-gradient(115deg,rgba(255,255,255,.095),rgba(255,255,255,.025));
@@ -142,12 +238,12 @@ body:not(.minecraft-theme) .banner-strip {
   -webkit-backdrop-filter: blur(20px);
   backdrop-filter: blur(20px);
 }
-body:not(.minecraft-theme) .testimonial-video {
+body:not(.gta-theme) .testimonial-video {
   border-radius: 22px;
   border-color: rgba(255,255,255,.16);
   box-shadow: 0 22px 65px rgba(0,0,0,.32);
 }
-body:not(.minecraft-theme) .music-player {
+body:not(.gta-theme) .music-player {
   border: 1px solid rgba(255,255,255,.17);
   border-radius: 20px;
   padding: 11px 15px;
@@ -156,11 +252,11 @@ body:not(.minecraft-theme) .music-player {
   backdrop-filter: saturate(180%) blur(28px);
   box-shadow: 0 16px 50px rgba(0,0,0,.42), inset 0 1px 0 rgba(255,255,255,.12);
 }
-body:not(.minecraft-theme) .music-cover {
+body:not(.gta-theme) .music-cover {
   border-radius: 11px;
   box-shadow: 0 4px 14px rgba(0,0,0,.3);
 }
-body:not(.minecraft-theme) .music-controls button {
+body:not(.gta-theme) .music-controls button {
   width: 31px;
   height: 31px;
   display: grid;
@@ -168,10 +264,10 @@ body:not(.minecraft-theme) .music-controls button {
   border-radius: 50%;
   background: rgba(255,255,255,.055);
 }
-body:not(.minecraft-theme) .music-controls button:hover {
+body:not(.gta-theme) .music-controls button:hover {
   background: rgba(255,255,255,.15);
 }
-body:not(.minecraft-theme) .theme-toggle {
+body:not(.gta-theme) .theme-toggle {
   border: 1px solid rgba(255,255,255,.17);
   border-radius: 999px;
   background: rgba(23,24,29,.68);
@@ -179,61 +275,61 @@ body:not(.minecraft-theme) .theme-toggle {
   backdrop-filter: blur(22px);
   box-shadow: 0 12px 35px rgba(0,0,0,.32), inset 0 1px 0 rgba(255,255,255,.1);
 }
-body:not(.minecraft-theme) .socials a {
+body:not(.gta-theme) .socials a {
   border-radius: 13px;
   border-color: rgba(255,255,255,.14);
   background: rgba(255,255,255,.05);
   -webkit-backdrop-filter: blur(14px);
   backdrop-filter: blur(14px);
 }
-body:not(.minecraft-theme) .site-footer {
+body:not(.gta-theme) .site-footer {
   border-top-color: rgba(255,255,255,.09);
 }
 @media (max-width:600px) {
-  body:not(.minecraft-theme) .nav-links {
+  body:not(.gta-theme) .nav-links {
     background: rgba(12,13,17,.94);
     -webkit-backdrop-filter: blur(24px);
     backdrop-filter: blur(24px);
     border-bottom-color: rgba(255,255,255,.12);
   }
-  body:not(.minecraft-theme) .music-player {
+  body:not(.gta-theme) .music-player {
     border-radius: 17px;
   }
 }
 @media (prefers-reduced-motion: no-preference) {
-  body:not(.minecraft-theme) .feature-card,
-  body:not(.minecraft-theme) .project-card,
-  body:not(.minecraft-theme) .service-card,
-  body:not(.minecraft-theme) .button,
-  body:not(.minecraft-theme) .nav-cta {
+  body:not(.gta-theme) .feature-card,
+  body:not(.gta-theme) .project-card,
+  body:not(.gta-theme) .service-card,
+  body:not(.gta-theme) .button,
+  body:not(.gta-theme) .nav-cta {
     transition: transform .25s ease, border-color .25s ease, background .25s ease, box-shadow .25s ease;
   }
 }
 
 
 /* Keep music controls distinct and prevent the previous/next buttons from collapsing */
-body:not(.minecraft-theme) .music-player {
+body:not(.gta-theme) .music-player {
   display: flex;
   flex-wrap: nowrap;
   width: max-content;
   max-width: calc(100vw - 36px);
   min-width: 0;
 }
-body:not(.minecraft-theme) .music-cover {
+body:not(.gta-theme) .music-cover {
   flex: 0 0 38px;
 }
-body:not(.minecraft-theme) .music-meta {
+body:not(.gta-theme) .music-meta {
   flex: 1 1 120px;
   min-width: 0;
 }
-body:not(.minecraft-theme) .music-controls {
+body:not(.gta-theme) .music-controls {
   display: flex;
   flex: 0 0 auto;
   flex-wrap: nowrap;
   gap: 3px;
   white-space: nowrap;
 }
-body:not(.minecraft-theme) .music-controls button {
+body:not(.gta-theme) .music-controls button {
   flex: 0 0 31px;
   width: 31px;
   min-width: 31px;
@@ -242,53 +338,53 @@ body:not(.minecraft-theme) .music-controls button {
   line-height: 1;
   white-space: nowrap;
 }
-body:not(.minecraft-theme) .music-volume {
+body:not(.gta-theme) .music-volume {
   flex: 0 0 65px;
 }
-body.minecraft-theme .music-player {
+body.gta-theme .music-player {
   display: flex;
   flex-wrap: nowrap;
   max-width: calc(100vw - 36px);
 }
-body.minecraft-theme .music-controls {
+body.gta-theme .music-controls {
   flex: 0 0 auto;
   flex-wrap: nowrap;
   white-space: nowrap;
 }
-body.minecraft-theme .music-controls button {
+body.gta-theme .music-controls button {
   flex: 0 0 30px;
   min-width: 30px;
   padding: 5px;
 }
 @media (max-width:600px) {
-  body:not(.minecraft-theme) .music-player {
+  body:not(.gta-theme) .music-player {
     gap: 6px;
     padding: 8px 9px;
   }
-  body:not(.minecraft-theme) .music-cover {
+  body:not(.gta-theme) .music-cover {
     flex-basis: 34px;
     width: 34px;
     height: 34px;
   }
-  body:not(.minecraft-theme) .music-meta {
+  body:not(.gta-theme) .music-meta {
     flex: 1 1 76px;
     min-width: 64px;
     max-width: 105px;
   }
-  body:not(.minecraft-theme) .music-controls {
+  body:not(.gta-theme) .music-controls {
     gap: 1px;
   }
-  body:not(.minecraft-theme) .music-controls button {
+  body:not(.gta-theme) .music-controls button {
     flex-basis: 28px;
     width: 28px;
     min-width: 28px;
     height: 30px;
   }
-  body.minecraft-theme .music-player {
+  body.gta-theme .music-player {
     gap: 5px;
     padding: 7px;
   }
-  body.minecraft-theme .music-controls button {
+  body.gta-theme .music-controls button {
     flex-basis: 27px;
     min-width: 27px;
     padding: 4px;
@@ -299,7 +395,7 @@ body.minecraft-theme .music-controls button {
 /* Discreet owner access link */
 .footer-links .owner-link{opacity:.38;font-size:10px;letter-spacing:.2px;transition:opacity .2s ease,color .2s ease}
 .footer-links .owner-link:hover,.footer-links .owner-link:focus-visible{opacity:1;color:#fff}
-body.minecraft-theme .footer-links .owner-link:hover,body.minecraft-theme .footer-links .owner-link:focus-visible{color:#c8e49b}
+body.gta-theme .footer-links .owner-link:hover,body.gta-theme .footer-links .owner-link:focus-visible{color:#ffd2ad}
 
 
 /* Custom support panel — Tawk.to conversation, Voltage-designed interface */
@@ -325,10 +421,5 @@ body.minecraft-theme .footer-links .owner-link:hover,body.minecraft-theme .foote
 .support-option small{color:#9699a4;font-size:10px}
 .support-foot{margin-top:15px;color:#777d89;font-size:10px;text-align:center}
 @keyframes support-in{from{opacity:0;transform:translateY(7px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
-body.minecraft-theme .support-widget{font-family:'Minecraft',monospace}
-body.minecraft-theme .support-prompt,body.minecraft-theme .support-panel,body.minecraft-theme .support-option{border:2px solid #66794a;border-radius:0;background:#20291a;color:#f1f0d7;backdrop-filter:none;box-shadow:4px 4px 0 #090d08}
-body.minecraft-theme .support-panel-head strong,body.minecraft-theme .support-panel p,body.minecraft-theme .support-option strong,body.minecraft-theme .support-option small,body.minecraft-theme .support-foot,body.minecraft-theme .support-kicker{font-family:'Minecraft',monospace}
-body.minecraft-theme .support-panel-head strong{font-size:13px}
-body.minecraft-theme .support-option strong{font-size:9px}
-body.minecraft-theme .support-option small,body.minecraft-theme .support-foot{font-size:7px}
+
 @media(max-width:600px){.support-widget{right:10px;bottom:75px}.support-panel{padding:17px}.support-prompt{padding:11px 14px;font-size:11px}}
