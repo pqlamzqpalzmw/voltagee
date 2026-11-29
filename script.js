@@ -77,23 +77,24 @@
   prev?.addEventListener('click', () => changeTrack(-1));
   volume?.addEventListener('input', () => { if (audio) audio.volume = Number(volume.value); });
 
-  const themeKey = 'voltage-minecraft-theme';
+  const themeKey = 'voltage-gta-theme';
   function applyTheme(enabled) {
-    document.body.classList.toggle('minecraft-theme', enabled);
+    document.body.classList.toggle('gta-theme', enabled);
     const button = document.querySelector('#theme-toggle');
     if (button) {
-      button.textContent = enabled ? 'MINECRAFT MODE: ON' : 'MINECRAFT MODE: OFF';
+      button.textContent = enabled ? 'GTA VI MODE: ON' : 'GTA VI MODE: OFF';
+      button.setAttribute('aria-label', 'Toggle GTA VI theme');
       button.setAttribute('aria-pressed', String(enabled));
     }
   }
-  let minecraftEnabled = false;
-  try { minecraftEnabled = localStorage.getItem(themeKey) === 'true'; } catch (_) {}
-  applyTheme(minecraftEnabled);
+  let gtaEnabled = false;
+  try { gtaEnabled = localStorage.getItem(themeKey) === 'true'; } catch (_) {}
+  applyTheme(gtaEnabled);
   document.addEventListener('click', event => {
     if (!event.target.closest('#theme-toggle')) return;
-    minecraftEnabled = !document.body.classList.contains('minecraft-theme');
-    applyTheme(minecraftEnabled);
-    try { localStorage.setItem(themeKey, String(minecraftEnabled)); } catch (_) {}
+    gtaEnabled = !document.body.classList.contains('gta-theme');
+    applyTheme(gtaEnabled);
+    try { localStorage.setItem(themeKey, String(gtaEnabled)); } catch (_) {}
   });
 
   function setupPage() {
@@ -107,7 +108,7 @@
       if (link.pathname.split('/').pop() === location.pathname.split('/').pop()) link.setAttribute('aria-current', 'page');
     });
     document.querySelectorAll('[data-year]').forEach(node => node.textContent = new Date().getFullYear());
-    applyTheme(minecraftEnabled);
+    applyTheme(gtaEnabled);
   }
   setupPage();
 
