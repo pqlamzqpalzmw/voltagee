@@ -23,7 +23,7 @@
     if (!audio) return;
     if (toggle) {
       toggle.innerHTML = audio.paused
-        ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>'
+        ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="currentColor" stroke="none"/></svg>'
         : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>';
       toggle.setAttribute('aria-label', audio.paused ? 'Play' : 'Pause');
     }
