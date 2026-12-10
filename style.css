@@ -436,10 +436,6 @@ body.gta-theme .footer-links .owner-link:hover,body.gta-theme .footer-links .own
   stroke-linecap:round;
   stroke-linejoin:round;
 }
-.music-controls button:nth-child(2) svg path:first-child {
-  fill:currentColor;
-  stroke:none;
-}
 .support-prompt-arrow {
   font-variant-emoji:text;
   font-size:16px;
