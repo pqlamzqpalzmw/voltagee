@@ -423,3 +423,72 @@ body.gta-theme .footer-links .owner-link:hover,body.gta-theme .footer-links .own
 @keyframes support-in{from{opacity:0;transform:translateY(7px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
 
 @media(max-width:600px){.support-widget{right:10px;bottom:75px}.support-panel{padding:17px}.support-prompt{padding:11px 14px;font-size:11px}}
+
+
+/* Mobile polish: keep controls legible and separated on narrow screens */
+.music-controls button svg {
+  display:block;
+  width:17px;
+  height:17px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:2;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.music-controls button:nth-child(2) svg path:first-child {
+  fill:currentColor;
+  stroke:none;
+}
+.support-prompt-arrow {
+  font-variant-emoji:text;
+  font-size:16px;
+  line-height:1;
+}
+@media (max-width:600px) {
+  .music-player {
+    left:10px;
+    right:10px;
+    bottom:calc(10px + env(safe-area-inset-bottom));
+    width:auto;
+    max-width:none;
+    justify-content:space-between;
+    gap:7px;
+    padding:9px 10px;
+  }
+  .music-meta {
+    flex:1 1 auto;
+    min-width:0;
+    max-width:none;
+  }
+  .music-title,.music-artist {
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+  .music-controls {
+    flex:0 0 auto;
+    gap:3px;
+  }
+  .music-controls button {
+    width:32px!important;
+    min-width:32px!important;
+    height:32px!important;
+    flex-basis:32px!important;
+    display:grid;
+    place-items:center;
+    padding:0!important;
+  }
+  .music-controls button svg {
+    width:16px;
+    height:16px;
+  }
+  .support-widget {
+    right:10px;
+    bottom:calc(82px + env(safe-area-inset-bottom));
+    max-width:calc(100vw - 20px);
+  }
+  .support-prompt {
+    gap:8px;
+    padding:10px 13px;
+  }
+}
