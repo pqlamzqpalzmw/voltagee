@@ -21,7 +21,12 @@
 
   function renderMusicUI() {
     if (!audio) return;
-    if (toggle) toggle.textContent = audio.paused ? '▶' : 'Ⅱ';
+    if (toggle) {
+      toggle.innerHTML = audio.paused
+        ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>'
+        : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>';
+      toggle.setAttribute('aria-label', audio.paused ? 'Play' : 'Pause');
+    }
     if (state) state.textContent = audio.error ? 'UNAVAILABLE' : (audio.paused ? 'PAUSED' : 'PLAYING');
   }
   function loadTrack(index) {
@@ -161,7 +166,7 @@
       <div class="support-foot">Usually replies as soon as possible</div>
     </div>
     <button class="support-prompt" type="button" aria-expanded="false" aria-controls="support-panel">
-      <span class="support-status-dot"></span><span>Any more questions?</span><span class="support-prompt-arrow">↗</span>
+      <span class="support-status-dot"></span><span>Any more questions?</span><span class="support-prompt-arrow" aria-hidden="true">↗︎</span>
     </button>`;
   document.body.appendChild(support);
   const supportPanel = support.querySelector('#support-panel');
